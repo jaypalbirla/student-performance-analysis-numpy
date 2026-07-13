@@ -1,6 +1,23 @@
 # student-performance-analysis-numpy
 Student Performance Analysis using Python and NumPy for statistical analysis, grading, pass/fail evaluation, and data insights.
 
+## 🚀 Technologies Used
+
+- Python
+- NumPy
+
+---
+
+## ✨ Key Features
+
+- Student Performance Analysis
+- Statistical Calculations
+- Grade Assignment
+- Pass/Fail Evaluation
+- Subject-wise Analysis
+- Data Insights
+
+---
 ---
 ## 📸 Project Preview
 
